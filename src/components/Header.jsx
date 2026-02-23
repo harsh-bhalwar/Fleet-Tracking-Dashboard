@@ -9,6 +9,9 @@ export default function Header({ wsStatus }) {
             <p className="text-xs text-gray-400 mt-0.5 font-medium tracking-wide">
               Real-time vehicle monitoring • LogiNext Case Study
             </p>
+            <p>
+                Made by: <a href="https://github.com/harsh-bhalwar" target="_blank" rel="noopener noreferrer" className="cursor-pointer text-blue-500">Harsh Bhalwar</a>
+            </p>
           </div>
           <div className="flex items-center gap-2">
             <span
